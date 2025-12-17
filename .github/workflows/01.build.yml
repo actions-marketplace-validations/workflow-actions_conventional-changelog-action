@@ -29,7 +29,7 @@ jobs:
           echo "::set-output name=dir::$(yarn cache dir)"
 
       - name: cache yarn
-        uses: actions/cache@v2
+        uses: actions/cache@v5
         id: yarn-cache # use this to check for `cache-hit` (`steps.yarn-cache.outputs.cache-hit != 'true'`)
         if: ${{ steps.yarn-cache-dir-path.outputs.dir }}
         with:
@@ -39,7 +39,7 @@ jobs:
             ${{ runner.os }}-yarn-
 
       - name: cache parcel
-        uses: actions/cache@v2
+        uses: actions/cache@v5
         with:
           path: .parcel-cache
           key: ${{ runner.os }}-yarn
