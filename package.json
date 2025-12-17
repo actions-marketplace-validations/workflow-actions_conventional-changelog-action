@@ -32,7 +32,7 @@
     "jest-circus": "26.6.3",
     "mocha-param": "2.0.1",
     "nock": "13.0.11",
-    "parcel": "2.0.0-beta.2",
+    "parcel": "2.16.3",
     "prettier": "^2.2.1",
     "sinon": "10.0.0",
     "snyk": "1.587.0",
